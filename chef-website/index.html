@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الشيف يوسف | حلويات شرقية وغربية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top">AL RASHEDY</a>
+  <button class="menu-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false">☰</button>
+  <nav id="links">
+    <a href="#east">الحلويات الشرقية</a>
+    <a href="#chef">عن الشيف</a>
+    <a href="#west">الحلويات الغربية</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-text">
+    <h1>الحلو صناعة وشغف</h1>
+    <p>من كنافة الصباح لتورتة المناسبات، كل حاجة بتتعمل عندنا بإيد شيف.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#east">حلويات شرقية</a>
+      <a class="btn btn-alt" href="#west">حلويات غربية</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="east">
+  <div class="section-head">
+    <h2>الحلويات الشرقية</h2>
+    <p>طعم البيت والمناسبات، بالسمن البلدي والمكسرات.</p>
+  </div>
+  <div class="showcase">
+    <img src="images/east.webp" alt="تشكيلة حلويات شرقية: كنافة وبسبوسة وبقلاوة">
+    <div class="panel">
+      <div class="chips" data-group="east"></div>
+      <ul class="items" id="items-east"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="chef" id="chef">
+  <div class="chef-photo"><img src="images/chef.jpg" alt="AL RASHEDY في المطبخ"></div>
+  <h2>AL RASHEDY</h2>
+  <p>أنا بعمل الحلو بحب. بدأت من مطبخ البيت، ودلوقتي بجمع بين الحلويات الشرقية الأصيلة والغربية الحديثة في مكان واحد.</p>
+</section>
+
+<section class="section" id="west">
+  <div class="section-head">
+    <h2>الحلويات الغربية</h2>
+    <p>تورتات وباتيسري بتصميم أنيق وطعم متوازن.</p>
+  </div>
+  <div class="showcase flip">
+    <div class="duo">
+      <img src="images/west-cakes.jpg" alt="تورتات متنوعة">
+      <img src="images/west-slices.jpg" alt="قطع باتيسري">
+    </div>
+    <div class="panel">
+      <div class="chips" data-group="west"></div>
+      <ul class="items" id="items-west"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="section-head">
+    <h2>اطلب أو اسأل</h2>
+    <p>ابعت اسمك وطلبك وهنرد عليك.</p>
+  </div>
+  <form id="contactForm" novalidate>
+    <label>الاسم <input name="name" required></label>
+    <label>رقم الموبايل <input name="phone" inputmode="tel" required></label>
+    <label>الطلب <textarea name="msg" rows="4" required></textarea></label>
+    <button class="btn" type="submit">ابعت الطلب</button>
+    <p class="form-msg" id="formMsg" role="status"></p>
+  </form>
+</section>
+
+<footer>© <span id="year"></span> AL RASHEDY</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
